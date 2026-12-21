@@ -1,0 +1,39 @@
+# Stage 6 — Areas and Core Tasks
+
+## Goal
+
+Create a useful baseline implementation plan organized by project areas. Do not pretend that every future implementation detail can be predicted.
+
+## Questions
+
+For every area, clarify:
+
+- Its purpose, responsibility, and boundaries.
+- What it should represent or provide, and the outcome that shows it is complete.
+- Its main tasks, dependencies, and likely implementation order.
+- Recommended approaches and meaningful alternatives where they matter.
+- Initial checks and tests, and likely gaps the implementation agent should revisit.
+
+## What to record
+
+Record the agreed areas with their purpose, responsibility, boundaries, intended outcome, completion criteria, and core tasks. Keep the plan at the level of main work; the implementation agent may add tasks and tests when new requirements or risks emerge.
+
+### Task key and IDs
+
+Propose a 3–5 letter uppercase project key from the confirmed English project name and get user confirmation. Allocate project-wide sequential IDs (`MYAP-1`, `MYAP-2`), each new number one greater than the largest already allocated; never reuse a number. Subtasks use suffixes (`MYAP-12.1`). Check the working stage result and `planning/progress.md` for IDs already allocated before assigning new ones; `plan/plan.md` is created during final assembly. The confirmed key is recorded in the future package's `AGENTS.md` and in the header of `plan/plan.md`. The area is recorded in the task and plan, not encoded in the ID.
+
+### Task fields
+
+Each task must have a goal, dependencies, `Done when` criteria, and checks. Add concise recommended steps/approaches and optional executor/parent notes where useful. A task's status is not recorded in the card; it lives only in `plan/plan.md`.
+
+### Task layout
+
+In the final package, start with one `tasks.md` per area. Split into task-card files if the area exceeds about 10 tasks, its task file exceeds about 300 lines, or cards are notably detailed. If split, keep an ID/title/link index in `tasks.md`. `plan/plan.md` owns the single status for each task and lists IDs, titles, areas, dependencies, and brief notes without duplicating task cards.
+
+## Completion criteria
+
+Every major area has a clear purpose and outcome, completion criteria, and recommended core tasks. Dependencies and possible parallel work are explicit. The user agrees this baseline is enough to begin implementation, while understanding it can be extended.
+
+## Save to
+
+Save to `planning/06-areas-and-tasks.md`; update `planning/progress.md`.

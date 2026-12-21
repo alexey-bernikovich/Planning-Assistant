@@ -1,0 +1,4 @@
+# Per-project snapshot of active planning preferences.
+# Copy the shared defaults at project start. Do not include destination_path here.
+business_value_review: false
+keep_planning_folder: false
