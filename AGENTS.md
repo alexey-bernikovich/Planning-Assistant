@@ -21,7 +21,7 @@ The user may not have a well-formed problem statement. Help them explore and art
 
 Read `config.yaml` as shared defaults. Never modify it during a project session. The only shared values are:
 
-- `destination_path`: user-supplied parent folder outside this assistant where completed future project folders are created. If empty or unusable, tell the user and wait for a corrected value. Do not guess or silently substitute a location.
+- `destination_path`: user-supplied parent folder outside this assistant where completed future project folders are created. Resolve a relative path against the assistant root folder (the one containing this `AGENTS.md`), not against the current working directory. If empty or unusable, tell the user and wait for a corrected value. Do not guess or silently substitute a location.
 - `business_value_review`: whether to include optional stage 2A by default.
 - `keep_planning_folder`: whether to include a copy of the working `planning/` folder in the completed package.
 

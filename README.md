@@ -16,5 +16,6 @@ The package also includes:
 - [`base-skills/`](./base-skills/) — reusable skills copied into every future project package.
 - [`skills/`](./skills/) — the assistant's Agent Skills adapter (`skills/planning-assistant/`).
 - [`Planning/`](./Planning/) — per-project working folders; do not place shared assistant files here.
+- [`VERSIONING.md`](./VERSIONING.md) — how package versions are numbered and released.
 
 All files in this assistant package are written in English. The assistant replies in the language used by the person it is helping.

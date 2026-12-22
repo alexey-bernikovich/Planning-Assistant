@@ -2,8 +2,10 @@
 # Do not put project-specific overrides here. Each project receives a snapshot in Planning/<project>/planning/settings.yaml.
 
 # User-provided destination root for completed future project packages, outside this assistant folder.
+# A relative path is resolved against the assistant root folder (the one containing AGENTS.md),
+# not against the current working directory.
 # Leave empty only until the user supplies the path; the assistant must then ask and wait.
-destination_path: "C:\\Dev\\AI\\Projs\\Projects"
+destination_path: "../Projects"
 
 # Whether to include optional stage 2A, business value review, by default.
 business_value_review: false
