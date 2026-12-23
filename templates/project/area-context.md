@@ -23,4 +23,4 @@
 
 {{HIGH_LEVEL_APPROACH}}
 
-This is the planned baseline. The implementation agent may add or refine tasks and checks when new requirements or risks appear.
+Record agreed approaches that apply to this area here. The orchestrator may refine the area's tasks and checks when new requirements or risks appear, then use them to assign scopes within this area. Keep assignments and reports under `scopes/` beside this file as they are created.

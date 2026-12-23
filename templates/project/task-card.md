@@ -4,11 +4,10 @@
 - Depends on: {{TASK_IDS_OR_NONE}}
 - Done when: {{COMPLETION_CRITERIA}}
 - Checks: {{HOW_COMPLETION_IS_VERIFIED}}
-- Notes: {{OPTIONAL_RECOMMENDED_APPROACH}}
-- Executor: {{OPTIONAL_AGENT_OR_MODEL}}
+- Notes: {{OPTIONAL_AGREED_TASK_APPROACH}}
 - Parent: {{OPTIONAL_PARENT_TASK_ID}}
 
-#### Result (fill when work is completed or paused)
+#### Result (orchestrator fills when work is completed or paused)
 
 - Done: {{ONE_OR_TWO_LINES}}
 - Verified: {{CHECKS_PASSED}}

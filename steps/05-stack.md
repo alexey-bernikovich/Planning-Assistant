@@ -6,6 +6,8 @@ Choose or explicitly defer the stack after the business need, requirements, cons
 
 ## Questions
 
+Use the interview protocol in [Grill with Docs](../base-skills/grill-with-docs/SKILL.md) within this stage's boundaries.
+
 Consider only suitable options. Weigh platform fit, integration, skills and preferences of the developer, maintainability, availability, security, cost, and likely changes. Ask for developer preferences and constraints without treating familiarity as an automatic answer.
 
 ## Research

@@ -10,6 +10,8 @@ Help the user examine whether the proposed change appears useful enough to justi
 
 ## Questions
 
+Use the interview protocol in [Grill with Docs](../base-skills/grill-with-docs/SKILL.md) within this stage's boundaries.
+
 Choose only questions that fit the project. Explore who benefits, how important the problem is, current workarounds, expected costs or effort, and what assumptions would need checking. Ask what evidence the user already has; do not treat an estimate as a verified fact.
 
 ## What to record

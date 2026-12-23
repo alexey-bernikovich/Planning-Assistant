@@ -6,6 +6,8 @@ Organize the agreed needs into meaningful areas, describe their relationships, a
 
 ## Questions
 
+Use the interview protocol in [Grill with Docs](../base-skills/grill-with-docs/SKILL.md) within this stage's boundaries.
+
 Identify areas with distinct responsibility, clear inputs and outputs, and enough context or work to plan separately. Ask what each area owns and how it connects to others. Consider cross-cutting concerns such as security as their own area only when they have substantial independent tasks and checks; otherwise record their requirements in affected areas.
 
 Explore a small set of plausible approaches when the choice matters. Explain trade-offs. Ask whether likely future changes should influence boundaries, and where simpler design is sufficient. Treat SOLID and similar principles as context-dependent heuristics, not universal requirements.

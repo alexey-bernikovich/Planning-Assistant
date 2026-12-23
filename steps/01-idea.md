@@ -6,7 +6,7 @@ Help the user turn an early, incomplete, or fuzzy idea into a short description 
 
 ## Questions
 
-Start with an open invitation to describe the idea in the user's own words. Then ask a small batch of useful follow-ups. Depending on the idea, explore:
+Use the interview protocol in [Grill with Docs](../base-skills/grill-with-docs/SKILL.md) within this stage's boundaries. If the idea has not been described, invite the user to describe it in their own words first. Depending on the idea, explore:
 
 - What situation, frustration, opportunity, or curiosity led to the idea?
 - Who seems affected, if known?
@@ -19,9 +19,11 @@ Offer possible interpretations if the user is unsure. Explain them plainly and a
 
 In the stage result, capture a concise shared description of the idea, the motivating context, people or groups it may affect, the hoped-for change, and any important known facts, assumptions, or uncertainty. Do not turn it into detailed requirements, technical architecture, or a stack choice.
 
+Add a `Preliminary project complexity` section with a level and a short rationale from the [project complexity guide](../references/project-complexity.md). Base it on the work implied by the current idea and identify assumptions that could change it.
+
 ## Completion criteria
 
-Show the short description back to the user and invite corrections. Complete the stage only when the user agrees that it captures the current idea. If a core fact is unavailable, ask whether to record it as an assumption or risk.
+Show the short description and preliminary complexity estimate to the user. Complete the stage only when the user confirms the result. If a core fact is unavailable, ask whether to record it as an assumption or risk.
 
 ## Save to
 

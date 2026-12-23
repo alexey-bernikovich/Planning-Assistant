@@ -6,6 +6,8 @@ Turn the agreed idea into a clear intended outcome and a first project boundary.
 
 ## Questions
 
+Use the interview protocol in [Grill with Docs](../base-skills/grill-with-docs/SKILL.md) within this stage's boundaries.
+
 Clarify, as relevant:
 
 - What change or result should the project produce?
