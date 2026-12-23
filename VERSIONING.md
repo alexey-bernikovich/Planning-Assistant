@@ -18,11 +18,11 @@ In other words, while at `0.x`, anything that changes how a future project packa
 
 A change affects the contract when it changes any of the following:
 
-- the required files and folders of the assistant package (`README.md`, `AGENTS.md`, `SKILL.md`, `config.yaml`, `GLOSSARY.md`, `glossary.ru.md`, `steps/`, `templates/`, `base-skills/`, `skills/planning-assistant/`, `Planning/`);
+- the required files and folders of the assistant package (`README.md`, `AGENTS.md`, `SKILL.md`, `config.yaml`, `GLOSSARY.md`, `glossary.ru.md`, `steps/`, `references/`, `templates/`, `base-skills/`, `skills/planning-assistant/`, `Planning/`);
 - the stage route, the stage file names used for `planning/` result files, or the required step sections (`Goal`, `Questions`, `What to record`, `Completion criteria`, `Save to`);
 - the keys, types, allowed values, and meaning of settings in `config.yaml` and `planning/settings.yaml` (fixing a default value without changing the meaning of the key is PATCH);
 - the working folder layout (`Planning/<project>/planning/` with `progress.md`, `settings.yaml`, and stage result files);
-- the future project package layout (Q77) or the required sections of its `AGENTS.md`;
+- the future project package layout, including `solution/`, scope assignments and reports, or the required sections of its `AGENTS.md`;
 - task IDs, task-card fields, the result block, the plan table columns, or task status values and their location in `plan/plan.md`;
 - the base-skill layout (`base-skills/<skill>/SKILL.md`) or the rule that copies base skills into `skills/` of every future project package.
 

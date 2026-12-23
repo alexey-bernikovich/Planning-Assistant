@@ -1,6 +1,6 @@
 # Architecture Decisions — {{PROJECT_NAME}}
 
-Keep each material decision brief. Do not erase a replaced decision; mark it replaced and link the new decision.
+Record material architectural decisions and agreed project-wide practices here. Keep each entry brief. Do not erase a replaced decision; mark it replaced and link the new decision.
 
 ## {{DECISION_ID}} — {{DECISION_TITLE}}
 

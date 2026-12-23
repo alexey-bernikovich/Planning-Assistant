@@ -1,6 +1,6 @@
 # Tasks — {{AREA_NAME}}
 
-Task statuses live only in `plan/plan.md`. Use one task card per section below unless the area becomes large or cards become detailed; then move cards to separate files and keep this file as an ID/title/link index.
+The orchestrator maintains task statuses in `plan/plan.md`, assigns executors to scopes, and records task results in the cards. Use one task card per section below unless the area becomes large or cards become detailed; then move cards to separate files and keep this file as an ID/title/link index.
 
 ## {{TASK_ID}} — {{SHORT_TITLE}}
 
@@ -8,8 +8,7 @@ Task statuses live only in `plan/plan.md`. Use one task card per section below u
 - Depends on: {{TASK_IDS_OR_NONE}}
 - Done when: {{COMPLETION_CRITERIA}}
 - Checks: {{HOW_COMPLETION_IS_VERIFIED}}
-- Notes: {{OPTIONAL_RECOMMENDED_APPROACH}}
-- Executor: {{OPTIONAL_AGENT_OR_MODEL}}
+- Notes: {{OPTIONAL_AGREED_TASK_APPROACH}}
 - Parent: {{OPTIONAL_PARENT_TASK_ID}}
 
 ### Result

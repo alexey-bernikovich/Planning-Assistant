@@ -6,6 +6,8 @@ Clarify what the solution needs to do and the constraints that materially shape 
 
 ## Questions
 
+Use the interview protocol in [Grill with Docs](../base-skills/grill-with-docs/SKILL.md) within this stage's boundaries.
+
 Ask about applicable user types, key scenarios and workflows, functional needs, integrations, data, and operational environment. Explore important quality requirements such as security, privacy, accessibility, reliability, and performance when relevant. Ask about platform, budget, legal, organizational, and deployment constraints when they affect the project.
 
 Do not run a fixed exhaustive checklist. Tailor questions to the project and the user's expertise. Explain unfamiliar terms and offer examples.

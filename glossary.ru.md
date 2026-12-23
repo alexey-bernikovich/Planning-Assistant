@@ -5,13 +5,20 @@ Correspondences only; definitions live in [`GLOSSARY.md`](./GLOSSARY.md). In Rus
 | Canonical term | Russian dialogue forms | Notes |
 | --- | --- | --- |
 | Area | область, модуль | “Модуль” was used early; canonical term is Area. |
+| Executor | исполнитель | |
 | Future project package | пакет будущего проекта | Do not shorten to “project package” where it could be confused with the assistant package. |
 | Implementation agent | агент реализации | Distinct from the planning assistant. |
 | Model | модель, ИИ-модель | No specific role implied. |
+| Orchestrator | оркестратор, главный оркестратор | |
 | Planning assistant | планирующий ассистент | The assistant being designed. |
 | Planning assistant package | пакет планирующего ассистента | Its instructions, settings, rules, and skills. |
 | Planning stage | этап планирования, этап | A stage in the assistant's interview route. |
+| Project complexity | сложность проекта | Levels: низкая / средняя / высокая / очень высокая. |
 | Reopen | переоткрыть, реопен, реопенить | A task or planning stage returns to active work. |
+| Scope | скоуп | |
+| Scope assignment | поручение скоупа | |
+| Scope report | отчёт скоупа | |
+| Solution | solution, рабочее дерево проекта | |
 | Subagent | субагент, суб-агент | Generic delegation term, not tied to one role. |
 | Task | задача | A unit of work in the future project package. |
 | Task status | статус задачи | Distinct from planning stage status. |

@@ -6,6 +6,8 @@ Create a useful baseline implementation plan organized by project areas. Do not 
 
 ## Questions
 
+Use the interview protocol in [Grill with Docs](../base-skills/grill-with-docs/SKILL.md) within this stage's boundaries.
+
 For every area, clarify:
 
 - Its purpose, responsibility, and boundaries.
@@ -14,9 +16,15 @@ For every area, clarify:
 - Recommended approaches and meaningful alternatives where they matter.
 - Initial checks and tests, and likely gaps the implementation agent should revisit.
 
+Review the preliminary complexity estimate against the now-known stack, integrations, dependencies, and interactions between areas. If an older working project lacks the preliminary estimate, confirm and save it from the agreed idea before refining it. Propose an updated level and rationale using the [project complexity guide](../references/project-complexity.md). If the stack was deferred by agreement, identify the assumptions that could change the estimate.
+
 ## What to record
 
-Record the agreed areas with their purpose, responsibility, boundaries, intended outcome, completion criteria, and core tasks. Keep the plan at the level of main work; the implementation agent may add tasks and tests when new requirements or risks emerge.
+Record the agreed areas with their purpose, responsibility, boundaries, intended outcome, completion criteria, and core tasks. Keep the plan at the level of main work; the future project's orchestrator may add tasks and checks when implementation reveals new requirements or risks.
+
+Record the agreed current complexity level, short rationale, and date for the `Project complexity` section of `plan/plan.md`. Leave the preliminary estimate in `planning/01-idea.md`. Use the level to inform how finely to break down work, without fixing a count of scopes or executors.
+
+Record a project-specific verification strategy, including important existing behavior or interfaces that may warrant regression checks later. Every scope must verify its own criteria and the criteria of affected tasks, using appropriate automated or manual checks. The future project's orchestrator will choose any extra regression coverage based on the impact of the actual change.
 
 ### Task key and IDs
 
@@ -24,7 +32,7 @@ Propose a 3–5 letter uppercase project key from the confirmed English project 
 
 ### Task fields
 
-Each task must have a goal, dependencies, `Done when` criteria, and checks. Add concise recommended steps/approaches and optional executor/parent notes where useful. A task's status is not recorded in the card; it lives only in `plan/plan.md`.
+Each task must have a goal, dependencies, `Done when` criteria, and checks. Add an optional parent link and put agreed task-level approaches in `Notes`. Record area-level approaches under `Recommended implementation direction` in the area context and project-wide practices or architectural choices in the architecture decisions. The orchestrator assigns executors to scopes during implementation. Task status lives only in `plan/plan.md`.
 
 ### Task layout
 
@@ -32,7 +40,7 @@ In the final package, start with one `tasks.md` per area. Split into task-card f
 
 ## Completion criteria
 
-Every major area has a clear purpose and outcome, completion criteria, and recommended core tasks. Dependencies and possible parallel work are explicit. The user agrees this baseline is enough to begin implementation, while understanding it can be extended.
+Every major area has a clear purpose and outcome, completion criteria, and recommended core tasks. Dependencies and possible parallel work are explicit. The user confirms the baseline, current complexity estimate, and recommended verification strategy, understanding that the plan can be extended during implementation.
 
 ## Save to
 

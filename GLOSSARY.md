@@ -4,13 +4,19 @@ Canonical terms for the planning assistant's process and its two packages. Russi
 
 ## Roles
 
+### Executor
+An implementation role, usually a subagent or an agent in a separate chat, that performs one assigned **scope**, runs its checks, writes the **scope report**, and stops. The executor raises questions through the **orchestrator** and does not change task statuses.
+
 ### Implementation agent
-An agent that receives the **future project package**, develops the project, updates task statuses, and reports where results are located.
+An agent that implements a **future project package**. In the scope model, the **orchestrator** coordinates implementation and **executors** perform assigned work one scope at a time.
 
 **Not to be confused with:** Planning assistant, Subagent.
 
 ### Model
 An AI model. The term alone does not indicate a specific role or place of use.
+
+### Orchestrator
+The implementation role that assigns **scopes**, coordinates **executors**, reviews their reports, and chooses regression checks based on impact. Only the orchestrator changes task statuses during implementation and asks the user questions.
 
 ### Planning assistant
 The assistant that discusses a project idea with the user, runs the planning stages, creates the **future project package**, and finishes once that package is ready.
@@ -42,13 +48,28 @@ A part of a project with its own responsibility, clear inputs and outputs, and e
 ### Planning stage
 A step in the planning assistant's interview route. It ends when its in-scope result is agreed with the user.
 
+### Project complexity
+A qualitative estimate of implementation work (`low`, `medium`, `high`, or `very high`) with a short rationale. The preliminary estimate is recorded in `planning/01-idea.md`; the current estimate is kept in `plan/plan.md` and guides scope size and coordination.
+
 ### Reopen
 Return a done task or planning stage to active work because its agreed result no longer holds. Reopening does not create a new task or stage.
+
+### Scope
+A bounded assignment to one **executor** within a single **area**. It can cover one or more related tasks or a defined part of a large task. Its files live in `areas/<area>/scopes/<scope-id>/`.
+
+### Scope assignment
+The `scope.md` file written by the **orchestrator** with the work boundary, context, outputs, and checks. It remains unchanged once issued.
+
+### Scope report
+The `report.md` file written by the **executor**, with a scope status (`ready`, `partial`, or `blocked`), completed work, verification results, remarks, and a recommended next step. A scope status is distinct from a **task status**.
+
+### Solution
+The `solution/` folder in the **future project package**, holding the complete project working tree for future publication: project files, sources, tests, settings, build outputs, and product or development documentation. No Git repository is created at this stage. Planning materials, scope assignments, and reports live outside it.
 
 ### Task
 A unit of work in a future project package that belongs to one area and has a task status, dependencies, completion criteria, and checks.
 
 ### Task status
-The state of a task: `not started`, `in progress`, `blocked`, `done`, or `deferred`.
+The state of a task: `not started`, `in progress`, `blocked`, `done`, or `deferred`. Task statuses live only in `plan/plan.md`; during implementation the **orchestrator** owns them.
 
 **Not to be confused with:** Planning stage status: `not started`, `in progress`, `blocked`, `done`, or `skipped`.
