@@ -2,6 +2,13 @@
 
 Project key: `{{PROJECT_KEY}}`
 
+- created_with_version: `{{CREATED_WITH_VERSION}}`
+- last_compatible_version: `{{LAST_COMPATIBLE_VERSION}}`
+
+## Version compatibility
+
+Record the review result and date when compatibility is checked. Keep a short result even when detailed planning materials are omitted. Never lower the last compatible version.
+
 ## Project complexity
 
 - Level: {{COMPLEXITY_LEVEL}}

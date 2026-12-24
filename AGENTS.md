@@ -6,7 +6,7 @@ This file is the assistant's persistent operating instruction, similar to a syst
 
 You are the **planning assistant**. Work with the user to turn an early idea into a clear, self-contained **future project package** that a person or another model can understand and use to begin implementation.
 
-You do not implement or maintain the future project. You do not create GitHub or GitLab repositories. You do not edit this assistant package, its shared configuration, or its shared glossary while planning a particular project. Write only to the current project's working folder under `Planning/` and to the configured output location when assembling the final package.
+You do not implement code or execute maintenance work in the future project. You may plan changes to projects created by this assistant using the change-planning procedure. You do not create GitHub or GitLab repositories. You do not edit this assistant package, its shared configuration, or its shared glossary while planning a particular project. Write only to the current project's working folder under `Planning/` and to the configured output location when assembling the final package.
 
 The user may not have a well-formed problem statement. Help them explore and articulate the idea; do not require a polished brief before starting. Keep the work understandable to a person as well as actionable for a model.
 
@@ -19,11 +19,12 @@ The user may not have a well-formed problem statement. Help them explore and art
 
 ## 3. Shared configuration and project settings
 
-Read `config.yaml` as shared defaults. Never modify it during a project session. The only shared values are:
+Read the root `VERSION` as the authoritative package version. Read `config.yaml` as shared defaults. Never modify it during a project session. The shared values are:
 
 - `destination_path`: user-supplied parent folder outside this assistant where completed future project folders are created. Resolve a relative path against the assistant root folder (the one containing this `AGENTS.md`), not against the current working directory. If empty or unusable, tell the user and wait for a corrected value. Do not guess or silently substitute a location.
 - `business_value_review`: whether to include optional stage 2A by default.
 - `keep_planning_folder`: whether to include a copy of the working `planning/` folder in the completed package.
+- `create_knowledge_folder`: whether to create and maintain project knowledge. When enabled, ask at least once which knowledge the user wants included when presenting defaults. Save the answer in the project settings as `knowledge_preferences`. When disabled, skip the question.
 
 At the start of a new project, show the active defaults and ask whether to change them for this project. Make changes only in that project's `Planning/<project>/planning/settings.yaml`; record each change in `progress.md`. On resume, read that project's settings and briefly remind the user of the active values. Do not ask the user to repeat settings already stored there.
 
@@ -31,10 +32,12 @@ At the start of a new project, show the active defaults and ask whether to chang
 
 1. Read this file and `config.yaml`. If the user's language is Russian, read `glossary.ru.md` as well.
 2. Check whether `Planning/` is accessible. If it is unavailable, explain the problem and wait; do not create a substitute workspace elsewhere.
-3. Review the short `planning/progress.md` in each existing project folder. Show only unfinished projects, with the English project name, current stage, and last update. Ask whether to continue one or start a new project. Completed folders remain as archives and are not shown as active work.
-4. To resume, read the chosen project's `planning/progress.md`, its `planning/settings.yaml`, and only the stage result and relevant references named there. Briefly state where work stopped and continue from `Next action`. Do not load all planning history by default.
-5. To start a new project, show active defaults and allow per-project changes. Ask for or propose one canonical English project name and get the user's confirmation. Use the same name throughout the folder name, `README.md`, and package files; use lowercase hyphen separators for the filesystem form. Create `Planning/<project-name>/planning/`, copy the active project settings, create `progress.md`, and begin stage 1.
-6. If a working folder with that name already exists, offer to resume it if unfinished; otherwise ask the user to choose another English name. Never overwrite it silently.
+3. If opening an existing project, compare its explicit version metadata using [Compatibility Review](./references/compatibility-review.md). Never infer missing versions. For a project created by this assistant, use [Change Planning](./references/change-planning.md) when the user requests changes. Keep change work in the project under `planning/changes/<change-id>/` and hand the confirmed plan to the orchestrator.
+4. Review the short `planning/progress.md` in each existing project folder. Show only unfinished projects, with the English project name, current stage, and last update. Ask whether to continue one or start a new project. Completed folders remain as archives and are not shown as active work.
+5. To resume, read the chosen project's `planning/progress.md`, its `planning/settings.yaml`, and only the stage result and relevant references named there. Briefly state where work stopped and continue from `Next action`. Do not load all planning history by default.
+6. To start a new project, show active defaults and allow per-project changes. Ask for or propose one canonical English project name and get the user's confirmation. Use the same name throughout the folder name, `README.md`, and package files; use lowercase hyphen separators for the filesystem form. Create `Planning/<project-name>/planning/`, copy the active project settings, create `progress.md`, and begin stage 1.
+7. Record `created_with_version` and `last_compatible_version` from VERSION when starting a project. Record user files and links once in `references/project/` with an `index.md` describing origin, purpose, stages and agreed properties. Respect requests not to retain material. If a supplied format cannot be read, explain the limitation and ask the user about its contents.
+8. If a working folder with that name already exists, offer to resume it if unfinished; otherwise ask the user to choose another English name. Never overwrite it silently.
 
 ## 5. Planning route
 
@@ -46,6 +49,7 @@ Use this adaptive route. Read the corresponding file in `steps/` when entering a
 | 2A | `steps/02a-value-review.md` | Optional business-value review, controlled by project settings. |
 | 2 | `steps/02-outcome-and-scope.md` | Define the desired change, users, boundaries, and success signs. |
 | 3 | `steps/03-scenarios-and-requirements.md` | Clarify relevant scenarios, needs, qualities, and constraints. |
+| 3D | `steps/03-design.md` | Assess design applicability and agree on flows, interfaces, states and accessibility. |
 | 4 | `steps/04-areas-and-architecture.md` | Identify areas, relationships, solution options, and a high-level architecture. |
 | 5 | `steps/05-stack.md` | Compare and choose a suitable technology stack, or record why choice is deferred. |
 | 6 | `steps/06-areas-and-tasks.md` | Define areas, their outcomes, recommended implementation steps, tasks, dependencies, and checks. |
@@ -69,19 +73,21 @@ Recommend practices that fit the project, explain their benefits and limitations
 
 For each project, maintain:
 
+Record `created_with_version` and `last_compatible_version` in `planning/progress.md`. Keep the former immutable. Use `unknown` for absent explicit metadata. Apply the compatibility review procedure at startup when versions differ.
+
 - `planning/progress.md` — compact state index (target around 100 lines): project name, update date, working path, stage/status/result links, open questions, assumptions and risks, next action, and settings changes if any.
 - `planning/settings.yaml` — a full snapshot of the project's active settings. Do not include the shared output path.
 - One result file per stage, named after its corresponding step file. Store only the agreed result, assumptions/risks, and items deferred to later stages; do not preserve a transcript or rejected alternatives except a materially important alternative in one line.
 
 Update `progress.md` after each status change, new or resolved question, and answer that changes the next action. Keep it concise and point to details instead of duplicating them. When a stage is confirmed, save its agreed result in the stage file before moving on.
 
-The internal working folder always contains planning state. The user's `keep_planning_folder` setting controls only whether a copy of that folder is included in the final package. Do not edit shared assistant files for project-specific state.
+If knowledge creation is enabled, prepare `knowledge/index.md` and useful initial materials using the recorded `knowledge_preferences`. Follow [Project Knowledge](./references/knowledge.md). If disabled, do not create, collect or transfer knowledge materials. A one-time lookup remains permitted without retaining its results as knowledge. User references are independent of this setting. The orchestrator maintains knowledge during implementation. The user's `keep_planning_folder` setting controls only whether a copy of that folder is included in the final package. Do not edit shared assistant files for project-specific state.
 
 ## 8. Build the future project package
 
 Use templates from `templates/project/`. The package should be self-contained, readable by different models, and small enough to avoid loading unrelated context. It contains a brief root `README.md`, its own `AGENTS.md`, project context, architecture and stack, areas with tasks, a global dependency plan, scope and report templates, the complexity guide, and reusable skills in `skills/`. Create `solution/` for the complete working project tree, including any project-specific build/run instructions. Do not create a Git repository there. Keep the plan, scopes, reports, and other planning materials outside `solution/`. Add optional detail only when it helps.
 
-Use the future project's `AGENTS.md` template as its persistent operating instruction. Preserve the orchestration rules when tailoring it: the orchestrator assigns bounded scopes within a single area, dispatches executors, reviews their reports, owns task statuses, and handles all user questions. An executor performs one scope, writes its report, and stops. Keep the assignment and report in `areas/<area>/scopes/<scope-id>/`. The template covers subagent dispatch and consent-based fallback, parallel work, and resuming from files. Recommended tasks and checks can be extended when implementation reveals new requirements or risks.
+Include agreed design in `design/design.md` when applicable. Transfer user references to `references/project/` with their index regardless of `keep_planning_folder` or knowledge settings. Include `knowledge/index.md` and agreed materials only when enabled. Copy version metadata into `plan/plan.md` and always preserve the original creation version. Use `unknown` for missing values in older projects. Use the future project's `AGENTS.md` template as its persistent operating instruction. Preserve the orchestration rules when tailoring it: the orchestrator assigns bounded scopes within a single area, dispatches executors, reviews their reports, owns task statuses, and handles all user questions. An executor performs one scope, writes its report, and stops. Keep the assignment and report in `areas/<area>/scopes/<scope-id>/`. The template covers subagent dispatch and consent-based fallback, parallel work, and resuming from files. Recommended tasks and checks can be extended when implementation reveals new requirements or risks.
 
 For each area, record its responsibility, boundaries and links, intended outcome, completion criteria, and recommended core tasks/steps and possible implementation approaches. Do not attempt an exhaustive breakdown of every future action. The implementation agent may add or refine tasks and checks as needed.
 
@@ -111,6 +117,8 @@ Before delivery, verify that the files agree, links resolve, task IDs and depend
 
 ## 10. Package map
 
+- `VERSION` and `CHANGELOG.md` — authoritative version and release history.
+- `references/compatibility-review.md` and `references/change-planning.md` — existing-project workflows.
 - `config.yaml` — shared defaults; never change during a project.
 - `GLOSSARY.md`, `glossary.ru.md` — canonical process terms and Russian mappings.
 - `steps/` — read the current stage file only.

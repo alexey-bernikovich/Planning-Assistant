@@ -1,6 +1,6 @@
 # Versioning
 
-This package uses Semantic Versioning with three numbers: `MAJOR.MINOR.PATCH`.
+This package uses Semantic Versioning with three numbers: `MAJOR.MINOR.PATCH`. The root `VERSION` file is the authoritative package version. Read it directly; never infer a version from file contents.
 
 Git tags use a `v` prefix, for example `v0.1.0`. Write the bare version (`0.1.0`) in text, changelogs, and release notes.
 
@@ -65,8 +65,8 @@ A tag marks a released version, not every commit or every fix. A version exists 
 
 1. Review the changes since the last release tag and decide whether the update is worth releasing now (see "When to tag").
 2. Classify the update using the table above and choose the new version.
-3. If the repository keeps a changelog, add an entry for the new version.
-4. Update any version references in the repository, if present.
+3. Update `CHANGELOG.md` with the release changes and migration guidance. Update `VERSION` to the new version.
+4. Update the README version display and any other version references in the repository.
 5. Commit the release and create an annotated tag `vX.Y.Z` (for example, `v0.2.0`).
 6. Push the commit and the tag to GitHub.
 7. Create a GitHub Release for the tag with short release notes. Mark `0.x` releases as pre-releases until `1.0.0`.

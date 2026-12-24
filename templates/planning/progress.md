@@ -2,6 +2,8 @@
 
 - Last updated: {{DATE}}
 - Working folder: `{{WORKING_PATH}}`
+- created_with_version: `{{CREATED_WITH_VERSION}}`
+- last_compatible_version: `{{LAST_COMPATIBLE_VERSION}}`
 
 ## Stage status
 
@@ -11,6 +13,7 @@
 | 2A | Business value review | not started | `02a-value-review.md` | |
 | 2 | Outcome and scope | not started | `02-outcome-and-scope.md` | |
 | 3 | Scenarios and requirements | not started | `03-scenarios-and-requirements.md` | |
+| 3D | Design | not started | `03-design.md` | |
 | 4 | Areas and architecture | not started | `04-areas-and-architecture.md` | |
 | 5 | Technology stack | not started | `05-stack.md` | |
 | 6 | Areas and tasks | not started | `06-areas-and-tasks.md` | |
