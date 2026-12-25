@@ -14,6 +14,8 @@ Do not run a fixed exhaustive checklist. Tailor questions to the project and the
 
 ## What to record
 
+Capture supplied reference files and links in `references/project/index.md` with origin, purpose, related stages and agreed properties. Store each file once and link to it from the result. Respect requests not to retain material.
+
 Record prioritized needs and scenarios, important quality requirements, constraints, and unresolved assumptions or risks. Distinguish requirements from possible solutions. Record agreed project-specific terms in the stage result; the final assembly will populate `context/glossary.md`. Do not write to the final package during planning.
 
 ## Completion criteria

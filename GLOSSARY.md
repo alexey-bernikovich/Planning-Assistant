@@ -73,3 +73,27 @@ A unit of work in a future project package that belongs to one area and has a ta
 The state of a task: `not started`, `in progress`, `blocked`, `done`, or `deferred`. Task statuses live only in `plan/plan.md`; during implementation the **orchestrator** owns them.
 
 **Not to be confused with:** Planning stage status: `not started`, `in progress`, `blocked`, `done`, or `skipped`.
+
+
+## Compatibility and project material
+
+### Created with version
+The explicit Planning Assistant version that created a project. The value is immutable; use `unknown` if no explicit version exists.
+
+### Last compatible version
+The highest Planning Assistant version with a successfully reviewed compatible project contract. Never lower the value.
+
+### Compatibility review
+A review of project materials against the running assistant's contract. It may be resumed from `planning/compatibility/<version>/progress.md`.
+
+### Design stage
+The stage between scenarios and architecture that describes applicable interaction flows, interfaces, states, style and accessibility.
+
+### Project references
+User-supplied files and links retained in `references/project/` with an index describing their origin and purpose.
+
+### Project knowledge
+Optional, curated project material with source, version, date and applicability recorded in `knowledge/index.md`.
+
+### Change planning
+The process of agreeing changes to a project created by Planning Assistant, using `planning/changes/<change-id>/` and transferring the confirmed plan to the orchestrator.

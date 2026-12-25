@@ -16,6 +16,8 @@ Record the final package contents assembled from the confirmed stage results, th
 
 ## Assembly
 
+Carry the explicit version metadata into `plan/plan.md`. Transfer agreed design to `design/design.md` when applicable. Always transfer retained user references and their index to `references/project/`. When enabled, create `knowledge/index.md` and transfer agreed knowledge materials. These folders are independent of the optional copy of `planning/`. Preserve a short compatibility review result when one exists, even if detailed planning materials are omitted.
+
 1. Read confirmed stage-result files and project settings, not the whole dialogue. Check the preliminary and current assessments against the [project complexity guide](../references/project-complexity.md); carry forward the current assessment without replacing the preliminary one in `planning/01-idea.md`.
 2. Populate the relevant files from `templates/project/`. Keep the root README short and state the same canonical English project name used by the folder.
 3. Build `AGENTS.md` from the project template. Preserve its operating rules for orchestrators and executors and tailor its navigation to the files that exist.

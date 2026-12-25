@@ -14,6 +14,9 @@ For the short entry point, see [`README.md`](./README.md). For the confirmed pur
 | --- | --- | --- |
 | `README.md` | What is this project and where to start? | First opening |
 | `context/overview.md` | Why, for whom, boundaries, needs, risks? | Before design or work that affects scope |
+| `design/design.md` | What interaction design was agreed? | Before interface work, when applicable |
+| `references/project/index.md` | What user references apply? | When using supplied material |
+| `knowledge/index.md` | What project knowledge is available? | When knowledge is enabled |
 | `context/glossary.md` | What do project-specific terms mean? | A domain term is unfamiliar or ambiguous |
 | `architecture/overview.md` | What areas and high-level relationships are planned? | A task crosses areas or changes interfaces |
 | `architecture/stack.md` | Which technologies were chosen and why? | Technology work or a proposed change |
@@ -33,6 +36,16 @@ For the short entry point, see [`README.md`](./README.md). For the confirmed pur
 The **orchestrator** coordinates implementation, owns the global task plan, and is the only role that asks the user questions. Start from `README.md` and `plan/plan.md`, including its `Continuation point`. Read the relevant project and area context, task cards, and any referenced decisions. Reconcile outstanding assignments and reports before dispatching more work.
 
 An **executor** receives one **scope**: a bounded assignment within one area. Read these instructions, the global plan, `scope.md`, and only the relevant area context, task cards, and references specified in the assignment. Work within the assigned boundaries. Write `report.md` and stop, even when the work is partial or blocked. Send discoveries and questions to the orchestrator through the report; do not ask the user directly, assign follow-up work, or edit the global plan.
+
+## Maintenance and requested changes
+
+Recognize a change request from the user's message and tell the user when clarification begins. Use `skills/grill-with-docs/SKILL.md` for interviews, including unspoken details and impact on requirements, design, data, architecture, areas and tasks. An unambiguous small edit can use a short confirmation. Assess the scale and recommend separate Planning Assistant planning for very large changes. The user decides.
+
+Pause new executor dispatch from the start of clarification until the user confirms the change and the documents and plan are updated. Let active executors finish their current assignments, then review reports against the agreed changes. Stop affected work if the user explicitly requests it. If the request is cancelled, retain the previous plan.
+
+Record change work in `planning/changes/<change-id>/` within the project. Update agreed documents and the plan, preserving completed task history. Add linked tasks for new work and reopen tasks whose original criteria no longer hold. The orchestrator accepts the plan, assigns scopes, and owns task statuses.
+
+When `knowledge/` exists, maintain its index and sources, including version, check date and applicable tasks. Use primary sources when research is needed. Read `references/project/index.md` for user references when present. Compare the package version with explicit project metadata before work when the running planning assistant is available. Preserve `created_with_version` and never lower `last_compatible_version`.
 
 ## Scope preparation and dispatch
 

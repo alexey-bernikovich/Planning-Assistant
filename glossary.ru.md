@@ -22,3 +22,13 @@ Correspondences only; definitions live in [`GLOSSARY.md`](./GLOSSARY.md). In Rus
 | Subagent | субагент, суб-агент | Generic delegation term, not tied to one role. |
 | Task | задача | A unit of work in the future project package. |
 | Task status | статус задачи | Distinct from planning stage status. |
+
+| Canonical term | Russian dialogue | Notes |
+| --- | --- | --- |
+| Created with version | версия создания | Исходная версия, сохраняется без изменений. |
+| Last compatible version | последняя совместимая версия | Не понижается после проверки. |
+| Compatibility review | проверка совместимости | Проверка материалов проекта по текущему контракту. |
+| Design stage | этап дизайна | Потоки, интерфейсы, состояния и доступность. |
+| Project references | референсы проекта | Материалы пользователя и их индекс. |
+| Project knowledge | знания проекта | Необязательная база материалов с источниками. |
+| Change planning | планирование изменений | Согласование изменений существующего проекта. |

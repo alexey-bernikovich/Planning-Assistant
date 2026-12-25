@@ -17,6 +17,8 @@ Offer possible interpretations if the user is unsure. Explain them plainly and a
 
 ## What to record
 
+Record any supplied references for this or later stages in the project reference index. When knowledge is enabled, carry forward the user's knowledge preferences from the defaults review.
+
 In the stage result, capture a concise shared description of the idea, the motivating context, people or groups it may affect, the hoped-for change, and any important known facts, assumptions, or uncertainty. Do not turn it into detailed requirements, technical architecture, or a stack choice.
 
 Add a `Preliminary project complexity` section with a level and a short rationale from the [project complexity guide](../references/project-complexity.md). Base it on the work implied by the current idea and identify assumptions that could change it.

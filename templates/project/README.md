@@ -14,6 +14,10 @@ Read [`AGENTS.md`](./AGENTS.md) for the operating instructions and navigation ma
 
 The working project lives in `solution/`, including stack-specific build and run instructions when needed. The implementation plan and scope reports stay outside it.
 
+## Design and references
+
+Link to `design/design.md` when applicable and `references/project/index.md` when user references exist. Link to `knowledge/index.md` when knowledge is enabled.
+
 ## Repository
 
 {{REPOSITORY_URL_OR_NOT_CREATED}}

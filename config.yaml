@@ -12,3 +12,6 @@ business_value_review: false
 
 # Whether to include a copy of the project's internal planning folder in the final package by default.
 keep_planning_folder: false
+
+# Create and maintain the project knowledge folder by default.
+create_knowledge_folder: true
