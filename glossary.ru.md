@@ -5,6 +5,7 @@ Correspondences only; definitions live in [`GLOSSARY.md`](./GLOSSARY.md). In Rus
 | Canonical term | Russian dialogue forms | Notes |
 | --- | --- | --- |
 | Area | область, модуль | “Модуль” was used early; canonical term is Area. |
+| Execution profile | профиль исполнения | `Ultra Compact`, `Compact`, `Standard`, `Strict`. |
 | Executor | исполнитель | |
 | Future project package | пакет будущего проекта | Do not shorten to “project package” where it could be confused with the assistant package. |
 | Implementation agent | агент реализации | Distinct from the planning assistant. |
@@ -14,6 +15,7 @@ Correspondences only; definitions live in [`GLOSSARY.md`](./GLOSSARY.md). In Rus
 | Planning assistant package | пакет планирующего ассистента | Its instructions, settings, rules, and skills. |
 | Planning stage | этап планирования, этап | A stage in the assistant's interview route. |
 | Project complexity | сложность проекта | Levels: низкая / средняя / высокая / очень высокая. |
+| Quick changes | очередь мелких изменений, очередь мелких правок | |
 | Reopen | переоткрыть, реопен, реопенить | A task or planning stage returns to active work. |
 | Scope | скоуп | |
 | Scope assignment | поручение скоупа | |

@@ -15,3 +15,8 @@ keep_planning_folder: false
 
 # Create and maintain the project knowledge folder by default.
 create_knowledge_folder: true
+
+# Shared execution defaults that a project can override.
+max_parallel_executors: 3
+enable_quick_changes: true # Applies only to Standard and Strict.
+visual_polish_checkpoint_passes: 2 # Review checkpoint, not a limit.

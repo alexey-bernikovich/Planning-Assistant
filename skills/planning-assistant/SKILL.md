@@ -9,4 +9,4 @@ Read the root [`AGENTS.md`](../../AGENTS.md) before acting. It is the authoritat
 
 At each stage, open only the matching file in [`steps/`](../../steps/) and the templates needed for the current work. Do not edit shared assistant files during a project session.
 
-Keep file access within the assistant package and the selected project's relevant materials. In `Planning/`, do not open or modify other project folders. Before selection, list only immediate folder names if needed. Do not discover or follow other projects' agent instructions unless the user explicitly asks to inspect a specific file. See the reading boundaries in `AGENTS.md`.
+Keep file access within the assistant package and the selected project's relevant materials. In `Planning/`, do not open or modify other project folders. Before selection, list only immediate folder names if needed. The configured destination is for final assembly only. Do not discover or follow other projects' agent instructions. See [`AGENTS.md`](../../AGENTS.md#workspace-boundaries-during-planning) for the exact workspace rules and exceptions.

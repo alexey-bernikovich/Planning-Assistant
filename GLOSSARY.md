@@ -8,7 +8,7 @@ Canonical terms for the planning assistant's process and its two packages. Russi
 An implementation role, usually a subagent or an agent in a separate chat, that performs one assigned **scope**, runs its checks, writes the **scope report**, and stops. The executor raises questions through the **orchestrator** and does not change task statuses.
 
 ### Implementation agent
-An agent that implements a **future project package**. In the scope model, the **orchestrator** coordinates implementation and **executors** perform assigned work one scope at a time.
+An agent that implements a **future project package**. The **execution profile** determines which work the **orchestrator** handles directly and which work **executors** perform.
 
 **Not to be confused with:** Planning assistant, Subagent.
 
@@ -16,7 +16,7 @@ An agent that implements a **future project package**. In the scope model, the *
 An AI model. The term alone does not indicate a specific role or place of use.
 
 ### Orchestrator
-The implementation role that assigns **scopes**, coordinates **executors**, reviews their reports, and chooses regression checks based on impact. Only the orchestrator changes task statuses during implementation and asks the user questions.
+The implementation role that owns the plan, coordinates work according to the **execution profile**, and reviews results. Only the orchestrator dispatches **executors**, changes task statuses during implementation, and asks the user questions.
 
 ### Planning assistant
 The assistant that discusses a project idea with the user, runs the planning stages, creates the **future project package**, and finishes once that package is ready.
@@ -45,23 +45,29 @@ A part of a project with its own responsibility, clear inputs and outputs, and e
 
 **Avoid:** Module, when a more precise area name is available.
 
+### Execution profile
+A user-confirmed approach to delegation, scope sizing, verification, and independent review for a **future project package**.
+
 ### Planning stage
 A step in the planning assistant's interview route. It ends when its in-scope result is agreed with the user.
 
 ### Project complexity
 A qualitative estimate of implementation work (`low`, `medium`, `high`, or `very high`) with a short rationale. The preliminary estimate is recorded in `planning/01-idea.md`; the current estimate is kept in `plan/plan.md` and guides scope size and coordination.
 
+### Quick changes
+A persistent queue of small changes awaiting promotion into regular **tasks** and **scopes**.
+
 ### Reopen
 Return a done task or planning stage to active work because its agreed result no longer holds. Reopening does not create a new task or stage.
 
 ### Scope
-A bounded assignment to one **executor** within a single **area**. It can cover one or more related tasks or a defined part of a large task. Its files live in `areas/<area>/scopes/<scope-id>/`.
+A bounded assignment within a single **area**, covering related **tasks** or a defined part of a large task. It is handled by one **executor** or directly by the **orchestrator** when the **execution profile** allows it.
 
 ### Scope assignment
 The `scope.md` file written by the **orchestrator** with the work boundary, context, outputs, and checks. It remains unchanged once issued.
 
 ### Scope report
-The `report.md` file written by the **executor**, with a scope status (`ready`, `partial`, or `blocked`), completed work, verification results, remarks, and a recommended next step. A scope status is distinct from a **task status**.
+The record of the **scope** outcome (`ready`, `partial`, or `blocked`), completed work, verification, and a recommended next step, written by the agent who performed the work. A scope status is distinct from a **task status**.
 
 ### Solution
 The `solution/` folder in the **future project package**, holding the complete project working tree for future publication: project files, sources, tests, settings, build outputs, and product or development documentation. No Git repository is created at this stage. Planning materials, scope assignments, and reports live outside it.

@@ -1,0 +1,11 @@
+# Effective project settings copied from planning/settings.yaml at assembly.
+# The confirmed profile and its rationale live in plan.md.
+max_parallel_executors: 3
+enable_quick_changes: true
+visual_polish_checkpoint_passes: 2
+
+# Project-only policy. Inherit the orchestrator's model unless the user configures selection.
+model_policy:
+  mode: inherit
+  allowed_models_by_category: {} # Category -> list of approved model IDs or names.
+  model_assignments: {} # Category -> user-selected model from that category's list.

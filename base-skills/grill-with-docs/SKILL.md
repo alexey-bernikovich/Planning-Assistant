@@ -34,7 +34,7 @@ Each round reshapes the tree: settled decisions push the frontier outward and un
 
 ## Facts are yours; decisions are the user's
 
-Finding facts is your job, never the user's. When a frontier question needs a fact from the environment, the repository, the documentation, or the web, look it up yourself; use a subagent with fresh context when the client supports it. Do not ask the user for anything you can check yourself. The decisions are the user's: put each to them and wait.
+Finding facts is your job, never the user's. When a frontier question needs a fact from the environment, the repository, the documentation, or the web, look it up within the current project's access rules. Use a subagent only when the client, your role, and the selected execution profile (when applicable) permit it. Do not ask the user for anything you can check yourself within those rules. The decisions are the user's: put each to them and wait.
 
 ## Record decisions and terms as you go
 

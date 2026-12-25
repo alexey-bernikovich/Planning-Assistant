@@ -21,6 +21,13 @@ On reassessment, update these fields and add an entry under `Reassessment histor
 
 {{DATED_REASSESSMENTS_OR_NONE}}
 
+## Execution profile
+
+- Profile: {{CONFIRMED_EXECUTION_PROFILE}}
+- Rationale: {{PROFILE_RATIONALE}}
+
+See [the profile descriptions](./execution-profiles.md), [effective execution settings](./execution-settings.yaml), and the [quick-changes queue](./quick-changes.md). At start or resume, the orchestrator reads only the selected profile's description and reconciles the queue before dispatch or final acceptance.
+
 ## Continuation point
 
 {{CURRENT_STATE_AND_NEXT_ACTION}}
@@ -29,7 +36,9 @@ The orchestrator updates this after each scope review. Note the next action, pen
 
 ## Verification strategy
 
-{{PROJECT_CHECKS_AND_REGRESSION_RECOMMENDATIONS}}
+{{PROFILE_ALIGNED_TASK_SCOPE_INTEGRATION_AND_REGRESSION_CHECKS}}
+
+{{APPLICABLE_REVIEW_ACCEPTANCE_AND_UI_E2E_STRATEGY}}
 
 ## Task status
 
