@@ -7,3 +7,17 @@ create_knowledge_folder: true
 # Per-project preferences collected at startup when knowledge is enabled.
 # Keep an empty list when the user has no specific sources to request.
 knowledge_preferences: []
+
+# Snapshot the shared execution defaults at project start.
+max_parallel_executors: 3
+enable_quick_changes: true
+visual_polish_checkpoint_passes: 2
+
+# Set only after the user confirms the choice at stage 6.
+execution_profile: null
+
+# Project-only model policy. Use exact platform model IDs or names.
+model_policy:
+  mode: inherit # inherit or configured
+  allowed_models_by_category: {}
+  model_assignments: {} # Optional category-to-model assignments within the allowed lists.
